@@ -164,6 +164,6 @@
   }
   {
     name = "ms-surface/0017-cameras-extra";
-    patch = ./0017-cameras-extra;
+    patch = ./0017-cameras-extra.patch;
   }
 ]
