@@ -162,4 +162,8 @@
     name = "ms-surface/0016-hid-surface";
     patch = patchSrc + "/0016-hid-surface.patch";
   }
+  {
+    name = "ms-surface/0017-cameras-extra";
+    patch = ./0017-cameras-extra;
+  }
 ]
