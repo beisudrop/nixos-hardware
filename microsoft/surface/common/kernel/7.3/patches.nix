@@ -142,7 +142,7 @@
   }
   {
     name = "ms-surface/0013-cameras";
-    patch = patchSrc + "/0013-cameras.patch";
+    patch = ./0013-cameras.patch;
   }
   {
     name = "ms-surface/0014-amd-gpio";
